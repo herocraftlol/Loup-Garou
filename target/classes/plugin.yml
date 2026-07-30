@@ -1,0 +1,11 @@
+name: LoupGarou
+version: '1.0.1'
+main: com.loupgarou.LoupGarouPlugin
+api-version: '1.21'
+author: herocraftlol
+description: Plugin de Loup Garou pour Paper 1.21 - Le jeu classique du Loup-Garou avec rôles, votes, et système de jeu complet
+
+commands:
+  lg:
+    description: Commande principale du plugin Loup Garou
+    usage: /lg <create|gui|hub|leave|rename|delete|roleinfo|...>

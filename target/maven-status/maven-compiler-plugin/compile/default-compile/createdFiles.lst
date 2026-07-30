@@ -1,0 +1,17 @@
+com/loupgarou/listeners/VoteListener.class
+com/loupgarou/game/GamePhase.class
+com/loupgarou/LoupGarouPlugin.class
+com/loupgarou/game/LGGame.class
+com/loupgarou/commands/LGCommand.class
+com/loupgarou/listeners/ChatListener.class
+com/loupgarou/game/GameManager.class
+com/loupgarou/game/RoleType.class
+com/loupgarou/util/Items.class
+com/loupgarou/gui/GameGui$1.class
+com/loupgarou/listeners/GuiListener.class
+com/loupgarou/game/GameRuntime$1.class
+com/loupgarou/game/GameState.class
+com/loupgarou/listeners/PlayerListener.class
+com/loupgarou/gui/GameGui.class
+com/loupgarou/gui/GameGuiHolder.class
+com/loupgarou/game/GameRuntime.class

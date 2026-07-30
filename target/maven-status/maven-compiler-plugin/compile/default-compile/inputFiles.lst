@@ -1,0 +1,15 @@
+/workspace/project/src/main/java/com/loupgarou/LoupGarouPlugin.java
+/workspace/project/src/main/java/com/loupgarou/commands/LGCommand.java
+/workspace/project/src/main/java/com/loupgarou/game/GameManager.java
+/workspace/project/src/main/java/com/loupgarou/game/GamePhase.java
+/workspace/project/src/main/java/com/loupgarou/game/GameRuntime.java
+/workspace/project/src/main/java/com/loupgarou/game/GameState.java
+/workspace/project/src/main/java/com/loupgarou/game/LGGame.java
+/workspace/project/src/main/java/com/loupgarou/game/RoleType.java
+/workspace/project/src/main/java/com/loupgarou/gui/GameGui.java
+/workspace/project/src/main/java/com/loupgarou/gui/GameGuiHolder.java
+/workspace/project/src/main/java/com/loupgarou/listeners/ChatListener.java
+/workspace/project/src/main/java/com/loupgarou/listeners/GuiListener.java
+/workspace/project/src/main/java/com/loupgarou/listeners/PlayerListener.java
+/workspace/project/src/main/java/com/loupgarou/listeners/VoteListener.java
+/workspace/project/src/main/java/com/loupgarou/util/Items.java
